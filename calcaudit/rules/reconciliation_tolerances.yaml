@@ -1,0 +1,56 @@
+attributes:
+  lane_configuration:
+    mode: exact
+    tolerance: 0.0
+    attribute_class: safety_driving
+    severity: Critical
+  carriageway_side:
+    mode: exact
+    tolerance: 0.0
+    attribute_class: safety_driving
+    severity: Major
+  span_count:
+    mode: exact
+    tolerance: 0.0
+    attribute_class: cost_driving
+    severity: Critical
+  project_length:
+    mode: relative
+    tolerance: 0.01
+    attribute_class: cost_driving
+    severity: Critical
+  design_life:
+    mode: exact
+    tolerance: 0.0
+    attribute_class: safety_driving
+    severity: Major
+  design_speed:
+    mode: exact
+    tolerance: 0.0
+    attribute_class: safety_driving
+    severity: Major
+  design_traffic_msa:
+    mode: relative
+    tolerance: 0.02
+    attribute_class: cost_driving
+    severity: Critical
+  subgrade_cbr:
+    mode: relative
+    tolerance: 0.05
+    attribute_class: cost_driving
+    severity: Major
+  span:
+    mode: relative
+    tolerance: 0.02
+    attribute_class: cost_driving
+    severity: Major
+  length:
+    mode: relative
+    tolerance: 0.02
+    attribute_class: cost_driving
+    severity: Major
+  default:
+    mode: relative
+    tolerance: 0.02
+    attribute_class: descriptive
+    severity: Minor

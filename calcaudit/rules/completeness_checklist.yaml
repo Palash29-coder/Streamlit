@@ -1,0 +1,22 @@
+required_sections:
+  - id: SEC-EXEC
+    name: "Executive Summary / Project Overview"
+    keywords: ["executive summary", "project overview", "salient features", "introduction"]
+  - id: SEC-TRAFFIC
+    name: "Traffic Survey & Forecast"
+    keywords: ["traffic survey", "aadt", "cvpd", "traffic forecast"]
+  - id: SEC-PAVEMENT
+    name: "Pavement Design"
+    keywords: ["pavement design", "cbr", "msa", "bituminous", "rigid pavement"]
+  - id: SEC-BOQ
+    name: "Cost Estimate / BOQ"
+    keywords: ["bill of quantities", "boq", "abstract of cost", "cost estimate"]
+  - id: SEC-ALIGNMENT
+    name: "Alignment / Cross Sections"
+    keywords: ["alignment", "cross section", "chainage", "plan and profile"]
+
+structure_mandatory_attributes:
+  bridge: ["chainage"]
+  flyover: ["chainage"]
+  culvert: ["chainage"]
+  toll_plaza: ["chainage"]
