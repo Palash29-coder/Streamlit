@@ -1,0 +1,13 @@
+rule_id: COMP-SEPARATION-MEMBRANE
+title: Separation Membrane Thickness Check
+clause: "TODO: Insert IRC:58 / MoRTH clause for separation membrane thickness"
+verified: false
+category: technical_violations
+severity: Advisory
+applies_to_attributes:
+  - separation_membrane_micron
+thresholds:
+  min_thickness_micron: "TODO"
+condition: "value < min_thickness_micron"
+description_template: "Separation membrane thickness {value} {unit} is below {min_thickness_micron} micron per {clause}."
+suggested_action: "Verify separation membrane thickness specification against IRC:58."

@@ -1,0 +1,13 @@
+rule_id: COMP-PROJECT-HEADER
+title: Project Header Consistency Check
+clause: "TODO: Insert NHAI DPR Manual clause for project header consistency"
+verified: false
+category: integrity_contamination
+severity: Advisory
+applies_to_attributes:
+  - project_header_highway
+thresholds:
+  canonical_highway: "TODO"
+condition: "value != canonical_highway"
+description_template: "Project header '{value}' differs from canonical highway '{canonical_highway}' per {clause}."
+suggested_action: "Verify project header highway number across all volume covers and title blocks."

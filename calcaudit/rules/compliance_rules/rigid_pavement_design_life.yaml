@@ -1,0 +1,13 @@
+rule_id: COMP-RIGID-DESIGN-LIFE
+title: Rigid Pavement Design Life Check
+clause: "TODO: Insert IRC:58 clause for rigid pavement design life"
+verified: false
+category: technical_violations
+severity: Advisory
+applies_to_attributes:
+  - design_life
+thresholds:
+  min_rigid_design_life_years: "TODO"
+condition: "value < min_rigid_design_life_years"
+description_template: "Design life {value} {unit} is below {min_rigid_design_life_years} years per {clause}."
+suggested_action: "Verify rigid pavement design life against IRC:58."

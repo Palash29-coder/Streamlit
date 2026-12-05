@@ -1,0 +1,13 @@
+rule_id: COMP-TRAFFIC-REGRESSION-STATE
+title: Traffic Regression State Consistency Check
+clause: "TODO: Insert IRC:108 / MoRTH clause for state socioeconomic traffic regression"
+verified: false
+category: integrity_contamination
+severity: Advisory
+applies_to_attributes:
+  - traffic_regression_state
+thresholds:
+  expected_state: "TODO"
+condition: "value != expected_state"
+description_template: "Traffic regression state '{value}' does not match project state '{expected_state}' per {clause}."
+suggested_action: "Confirm that elasticity/regression model uses the project corridor state."

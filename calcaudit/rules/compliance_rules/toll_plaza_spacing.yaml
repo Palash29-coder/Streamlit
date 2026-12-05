@@ -1,0 +1,13 @@
+rule_id: COMP-TOLL-PLAZA-SPACING
+title: Toll Plaza Minimum Spacing Check
+clause: "TODO: Insert NH Fee Rules / MoRTH clause for toll plaza spacing"
+verified: false
+category: technical_violations
+severity: Advisory
+applies_to_attributes:
+  - toll_plaza_spacing_km
+thresholds:
+  min_spacing_km: "TODO"
+condition: "value < min_spacing_km"
+description_template: "Toll plaza spacing {value} {unit} is below threshold {min_spacing_km} km per {clause}."
+suggested_action: "Confirm toll plaza spacing against verified NH Fee Rules."

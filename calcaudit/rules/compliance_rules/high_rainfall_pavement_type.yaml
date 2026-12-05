@@ -1,0 +1,14 @@
+rule_id: COMP-HIGH-RAINFALL-PAVEMENT
+title: High-Rainfall Zone Pavement Type Check
+clause: "TODO: Insert IRC/MoRTH clause for high-rainfall rigid/flexible pavement selection"
+verified: false
+category: technical_violations
+severity: Advisory
+applies_to_attributes:
+  - pavement_type
+  - annual_rainfall_mm
+thresholds:
+  high_rainfall_mm_threshold: "TODO"
+condition: "value > high_rainfall_mm_threshold"
+description_template: "Annual rainfall {value} {unit} exceeds threshold {high_rainfall_mm_threshold} per {clause}."
+suggested_action: "Verify pavement type selection (rigid vs flexible) against verified IRC/MoRTH rainfall criteria."

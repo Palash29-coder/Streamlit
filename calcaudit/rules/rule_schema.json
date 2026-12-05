@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CalcAudit-DPR Compliance Rule",
+  "type": "object",
+  "required": [
+    "rule_id",
+    "title",
+    "clause",
+    "verified",
+    "category",
+    "severity",
+    "applies_to_attributes",
+    "condition",
+    "description_template",
+    "suggested_action"
+  ],
+  "properties": {
+    "rule_id": { "type": "string", "minLength": 2 },
+    "title": { "type": "string", "minLength": 3 },
+    "clause": { "type": "string", "minLength": 2 },
+    "verified": { "type": "boolean" },
+    "category": {
+      "type": "string",
+      "enum": [
+        "missing_information",
+        "conflicting_information",
+        "technical_violations",
+        "calculation_errors",
+        "integrity_contamination"
+      ]
+    },
+    "severity": {
+      "type": "string",
+      "enum": ["Critical", "Major", "Minor", "Advisory"]
+    },
+    "applies_to_attributes": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 1
+    },
+    "thresholds": {
+      "type": "object"
+    },
+    "condition": { "type": "string", "minLength": 1 },
+    "description_template": { "type": "string", "minLength": 3 },
+    "suggested_action": { "type": "string", "minLength": 3 }
+  },
+  "additionalProperties": false
+}
