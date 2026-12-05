@@ -1,0 +1,11 @@
+# Axle load standard reference values for 4th-power VDF calculation.
+# Honesty Rule: Leave unverified thresholds as TODO / verified: false until confirmed.
+rule_id: VDF-AXLE-STANDARDS
+clause: "IRC:37 (Standard Axle Loads)"
+verified: false
+standard_axle_loads_kn:
+  single_axle_single_wheel: null  # TODO: verify IRC:37 standard load (kN)
+  single_axle_dual_wheel: null    # TODO: verify IRC:37 standard load (kN)
+  tandem_axle: null               # TODO: verify IRC:37 standard load (kN)
+  tridem_axle: null               # TODO: verify IRC:37 standard load (kN)
+power_exponent: 4.0
